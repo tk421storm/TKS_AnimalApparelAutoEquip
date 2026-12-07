@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+	<AAAE_PolicyAnimalGear>Animal gear</AAAE_PolicyAnimalGear>
+	<AAAE_PolicyAnimalNothing>Animal: nothing</AAAE_PolicyAnimalNothing>
+	<AAAE_RequireObedience>Only animals trained in Obedience dress themselves</AAAE_RequireObedience>
+	<AAAE_OnlyVisible>Skip apparel that would be invisible on the animal</AAAE_OnlyVisible>
+	<AAAE_OnlyVisibleDesc>Some armor (e.g. with Animal Armor: Universal) can be worn by animals that have no sprite for it; it is then drawn invisible. Animals still wear it when a colonist dresses them.</AAAE_OnlyVisibleDesc>
+</LanguageData>

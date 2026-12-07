@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ModMetaData>
+	<name>Animal Apparel - Auto Equip</name>
+	<author>tk421storm</author>
+	<packageId>tk421storm.AnimalApparelAutoEquip</packageId>
+	<supportedVersions>
+		<li>1.6</li>
+	</supportedVersions>
+	<description>Tame animals put on and swap their own apparel, following apparel policies like colonists do.
+
+- Apparel policy column on the Animals tab, per animal
+- New animals start on the "Animal gear" policy (animal apparel, 50-100% hit points); "Animal: nothing" keeps them bare
+- Only animals trained in Obedience dress themselves (setting)
+- Skips apparel that would be drawn invisible on that animal (setting)
+
+Needs Animal Apparel: Framework. Development build.</description>
+	<modDependencies>
+		<li>
+			<packageId>brrainz.harmony</packageId>
+			<displayName>Harmony</displayName>
+			<steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+		</li>
+		<li>
+			<packageId>Ingendum.AnimalApparelFramework</packageId>
+			<displayName>Animal Apparel: Framework</displayName>
+			<steamWorkshopUrl>steam://url/CommunityFilePage/3513825850</steamWorkshopUrl>
+		</li>
+	</modDependencies>
+	<loadAfter>
+		<li>brrainz.harmony</li>
+		<li>Ingendum.AnimalApparelFramework</li>
+	</loadAfter>
+	<incompatibleWith>
+		<li>Dylan.AnimalGear</li>
+	</incompatibleWith>
+</ModMetaData>

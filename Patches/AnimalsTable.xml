@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Patch>
+	<!-- Apparel policy per animal on the Animals tab (vanilla column; the framework gives tame animals an outfit tracker). -->
+	<Operation Class="PatchOperationInsert">
+		<xpath>Defs/PawnTableDef[defName="Animals"]/columns/li[text()="MedicalCare"]</xpath>
+		<order>Append</order>
+		<value>
+			<li>Outfit</li>
+		</value>
+	</Operation>
+</Patch>
